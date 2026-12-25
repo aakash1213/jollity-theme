@@ -1,0 +1,24 @@
+/* Block editor typography so posts and pages look like the front end. */
+@font-face { font-family: "Plus Jakarta Sans"; src: url("../fonts/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+
+body {
+	font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	font-size: 17px;
+	line-height: 1.7;
+	color: #33474a;
+}
+h1, h2, h3, h4, h5, h6,
+.editor-post-title__input {
+	font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+	color: #0b2427;
+	line-height: 1.2;
+	letter-spacing: -0.02em;
+	font-weight: 750;
+}
+a { color: #136469; }
+.wp-block { max-width: 780px; }
+.wp-block[data-align="wide"] { max-width: 1200px; }
+.wp-block[data-align="full"],
+.wp-block[data-type^="jec/"] { max-width: none; }
+blockquote { border-left: 4px solid #29B6BF; padding-left: 1.2em; margin-left: 0; font-style: italic; }

@@ -1,0 +1,4 @@
+# Built package (rebuild with: zip -r jollity.zip jollity)
+*.zip
+.DS_Store
+node_modules/

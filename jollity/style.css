@@ -1,0 +1,16 @@
+/*
+Theme Name: Jollity Education
+Theme URI: https://example.com/jollity-education
+Author: Jollity Education Center
+Description: A fast, SEO and GEO-ready education theme for Jollity Education Center (Authorised C-DAC Training Centre, Veraval). Every page, section, menu, course, FAQ and testimonial is managed from the WordPress admin through custom blocks, custom post types and the Customizer. Includes three.js 3D scenes, built-in Schema.org JSON-LD, Open Graph tags, llms.txt and an enquiry manager.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 7.1
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: jollity
+Tags: education, one-column, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready, block-styles, wide-blocks
+*/
+
+/* Main styles live in assets/css/main.css (enqueued by functions.php). */

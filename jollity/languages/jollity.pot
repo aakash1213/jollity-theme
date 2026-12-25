@@ -1,0 +1,1820 @@
+# Copyright (C) 2026 Jollity Education Center
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-04T14:24:00+00:00\n"
+"Project-Id-Version: Jollity Education 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/jollity\n"
+"X-Domain: jollity\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Jollity Education"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://example.com/jollity-education"
+msgstr ""
+
+#. Description of the theme
+#: style.css:5
+msgid "A fast, SEO and GEO-ready education theme for Jollity Education Center (Authorised C-DAC Training Centre, Veraval). Every page, section, menu, course, FAQ and testimonial is managed from the WordPress admin through custom blocks, custom post types and the Customizer. Includes three.js 3D scenes, built-in Schema.org JSON-LD, Open Graph tags, llms.txt and an enquiry manager."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "Jollity Education Center"
+msgstr ""
+
+#: 404.php:13
+msgid "The page you are looking for has moved or no longer exists. Try a search or head back to the home page."
+msgstr ""
+
+#: 404.php:15
+msgid "Go to home page"
+msgstr ""
+
+#: archive.php:25
+#: index.php:25
+msgid "Nothing found here yet."
+msgstr ""
+
+#: archive.php:31
+#: index.php:31
+#: single.php:43
+msgid "Sidebar"
+msgstr ""
+
+#. translators: %s: number of comments
+#: comments.php:17
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: footer.php:100
+msgid "Back to top"
+msgstr ""
+
+#: footer.php:103
+msgid "Quick contact"
+msgstr ""
+
+#: footer.php:105
+#: single-jec_course.php:100
+msgid "Call"
+msgstr ""
+
+#: footer.php:111
+msgid "Enquire"
+msgstr ""
+
+#: header.php:17
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:66
+msgid "Main menu"
+msgstr ""
+
+#: header.php:69
+msgid "Close menu"
+msgstr ""
+
+#: header.php:95
+#: inc/block-render.php:150
+#: searchform.php:14
+msgid "Search"
+msgstr ""
+
+#: header.php:100
+msgid "Open menu"
+msgstr ""
+
+#: inc/block-render.php:93
+#: inc/blocks.php:514
+msgid "This section is empty — add content in the block settings sidebar."
+msgstr ""
+
+#: inc/block-render.php:146
+#: inc/post-types.php:24
+msgid "Search courses"
+msgstr ""
+
+#: inc/block-render.php:250
+msgid "Highlights"
+msgstr ""
+
+#: inc/block-render.php:269
+msgid "Add course categories and assign courses to them."
+msgstr ""
+
+#: inc/block-render.php:309
+msgid "No courses yet — add them under Courses in the admin menu."
+msgstr ""
+
+#: inc/block-render.php:326
+msgid "Filter courses by category"
+msgstr ""
+
+#: inc/block-render.php:327
+msgid "All"
+msgstr ""
+
+#: inc/block-render.php:447
+msgid "Add testimonials under Testimonials in the admin menu."
+msgstr ""
+
+#: inc/block-render.php:458
+msgid "Student reviews"
+msgstr ""
+
+#: inc/block-render.php:477
+#: inc/template-tags.php:474
+#: single.php:33
+msgid "Previous"
+msgstr ""
+
+#: inc/block-render.php:477
+#: inc/template-tags.php:475
+#: single.php:34
+msgid "Next"
+msgstr ""
+
+#: inc/block-render.php:495
+msgid "Add faculty members under Faculty in the admin menu."
+msgstr ""
+
+#: inc/block-render.php:524
+msgid "Choose an FAQ group with questions in the block settings."
+msgstr ""
+
+#: inc/block-render.php:639
+msgid "Fill in your contact details in Appearance → Customize → Jollity Theme Options."
+msgstr ""
+
+#. translators: %s business name
+#: inc/block-render.php:652
+#, php-format
+msgid "Map showing %s"
+msgstr ""
+
+#: inc/block-render.php:675
+msgid "Publish blog posts to show them here."
+msgstr ""
+
+#: inc/block-render.php:699
+msgid "Institute"
+msgstr ""
+
+#: inc/block-render.php:700
+msgid "Recognition"
+msgstr ""
+
+#: inc/block-render.php:701
+msgid "Established"
+msgstr ""
+
+#: inc/block-render.php:702
+msgid "Address"
+msgstr ""
+
+#: inc/block-render.php:703
+msgid "Timings"
+msgstr ""
+
+#: inc/block-render.php:704
+msgid "Phone"
+msgstr ""
+
+#. translators: 1 rating 2 count
+#: inc/block-render.php:707
+msgid "Google rating"
+msgstr ""
+
+#: inc/block-render.php:707
+#, php-format
+msgid "%1$s / 5 from %2$s reviews"
+msgstr ""
+
+#: inc/block-render.php:711
+msgid "Courses offered"
+msgstr ""
+
+#: inc/block-render.php:715
+msgid "Students from"
+msgstr ""
+
+#: inc/blocks.php:16
+msgid "Small label above title"
+msgstr ""
+
+#: inc/blocks.php:17
+msgid "Section title"
+msgstr ""
+
+#: inc/blocks.php:17
+msgid "Wrap words in *asterisks* to highlight them."
+msgstr ""
+
+#: inc/blocks.php:18
+msgid "Section intro text"
+msgstr ""
+
+#: inc/blocks.php:21
+msgid "Heading alignment"
+msgstr ""
+
+#: inc/blocks.php:22
+msgid "Centre"
+msgstr ""
+
+#: inc/blocks.php:22
+msgid "Left"
+msgstr ""
+
+#: inc/blocks.php:35
+msgid "Background"
+msgstr ""
+
+#: inc/blocks.php:37
+msgid "White"
+msgstr ""
+
+#: inc/blocks.php:38
+msgid "Soft tint"
+msgstr ""
+
+#: inc/blocks.php:39
+msgid "Deep (dark)"
+msgstr ""
+
+#: inc/blocks.php:40
+msgid "Brand gradient"
+msgstr ""
+
+#: inc/blocks.php:44
+msgid "Section ID (for #links)"
+msgstr ""
+
+#: inc/blocks.php:55
+msgid "Button label"
+msgstr ""
+
+#: inc/blocks.php:56
+msgid "Button link"
+msgstr ""
+
+#: inc/blocks.php:61
+msgid "Hero with 3D scene"
+msgstr ""
+
+#: inc/blocks.php:63
+msgid "Main page hero with headline, buttons, trust chips and an interactive three.js scene."
+msgstr ""
+
+#: inc/blocks.php:65
+#: inc/meta-boxes.php:52
+msgid "Badge text"
+msgstr ""
+
+#: inc/blocks.php:66
+msgid "Headline (H1)"
+msgstr ""
+
+#: inc/blocks.php:66
+msgid "Wrap words in *asterisks* for the gradient highlight."
+msgstr ""
+
+#: inc/blocks.php:67
+msgid "Intro paragraph"
+msgstr ""
+
+#: inc/blocks.php:68
+#: inc/blocks.php:268
+msgid "Primary button label"
+msgstr ""
+
+#: inc/blocks.php:69
+#: inc/blocks.php:269
+msgid "Primary button link"
+msgstr ""
+
+#: inc/blocks.php:70
+#: inc/blocks.php:270
+msgid "Secondary button label"
+msgstr ""
+
+#: inc/blocks.php:71
+#: inc/blocks.php:271
+msgid "Secondary button link"
+msgstr ""
+
+#: inc/blocks.php:72
+msgid "Show course search"
+msgstr ""
+
+#: inc/blocks.php:73
+msgid "Search placeholder"
+msgstr ""
+
+#: inc/blocks.php:74
+msgid "Trust line (supports {rating}, {reviews})"
+msgstr ""
+
+#: inc/blocks.php:77
+msgid "Floating chips over the 3D scene"
+msgstr ""
+
+#: inc/blocks.php:79
+#: inc/blocks.php:105
+#: inc/blocks.php:194
+#: inc/blocks.php:214
+#: inc/meta-boxes.php:51
+#: inc/meta-boxes.php:299
+#: inc/meta-boxes.php:313
+msgid "Icon"
+msgstr ""
+
+#: inc/blocks.php:80
+#: inc/blocks.php:196
+#: inc/blocks.php:216
+#: inc/blocks.php:267
+msgid "Text"
+msgstr ""
+
+#: inc/blocks.php:81
+msgid "Small text"
+msgstr ""
+
+#: inc/blocks.php:86
+msgid "3D scene style"
+msgstr ""
+
+#: inc/blocks.php:87
+msgid "Knowledge core (orbiting skills)"
+msgstr ""
+
+#: inc/blocks.php:87
+msgid "Minimal orb"
+msgstr ""
+
+#: inc/blocks.php:90
+msgid "Optional image (replaces the 3D scene)"
+msgstr ""
+
+#: inc/blocks.php:94
+msgid "Counters / stats"
+msgstr ""
+
+#: inc/blocks.php:100
+msgid "Counters"
+msgstr ""
+
+#: inc/blocks.php:102
+msgid "Number (supports {years}, {courses}, {rating}, {reviews})"
+msgstr ""
+
+#: inc/blocks.php:103
+msgid "Suffix (e.g. +)"
+msgstr ""
+
+#: inc/blocks.php:104
+#: inc/blocks.php:333
+msgid "Label"
+msgstr ""
+
+#: inc/blocks.php:108
+msgid "Animated 3D particle wave behind"
+msgstr ""
+
+#: inc/blocks.php:114
+msgid "Scrolling ticker"
+msgstr ""
+
+#: inc/blocks.php:119
+msgid "Items source"
+msgstr ""
+
+#: inc/blocks.php:120
+msgid "Typed list"
+msgstr ""
+
+#: inc/blocks.php:120
+msgid "Course titles"
+msgstr ""
+
+#: inc/blocks.php:123
+msgid "Items (one per line)"
+msgstr ""
+
+#: inc/blocks.php:126
+msgid "Style"
+msgstr ""
+
+#: inc/blocks.php:127
+msgid "Brand band"
+msgstr ""
+
+#: inc/blocks.php:127
+msgid "Light"
+msgstr ""
+
+#: inc/blocks.php:133
+#: inc/post-types.php:44
+msgid "Course categories"
+msgstr ""
+
+#: inc/blocks.php:135
+msgid "Count label (e.g. courses)"
+msgstr ""
+
+#: inc/blocks.php:135
+msgid "Count label for 1 (e.g. course)"
+msgstr ""
+
+#: inc/blocks.php:138
+msgid "Courses grid"
+msgstr ""
+
+#: inc/blocks.php:143
+msgid "Limit to category"
+msgstr ""
+
+#: inc/blocks.php:144
+msgid "Number of courses (0 = all)"
+msgstr ""
+
+#: inc/blocks.php:145
+msgid "Featured courses only"
+msgstr ""
+
+#: inc/blocks.php:146
+msgid "Show category filter tabs"
+msgstr ""
+
+#: inc/blocks.php:147
+msgid "Filter \"All\" label"
+msgstr ""
+
+#: inc/blocks.php:154
+msgid "About / intro with image"
+msgstr ""
+
+#: inc/blocks.php:160
+#: inc/blocks.php:366
+msgid "Text (blank line = new paragraph)"
+msgstr ""
+
+#: inc/blocks.php:161
+#: inc/blocks.php:367
+msgid "Tick-list points (one per line)"
+msgstr ""
+
+#: inc/blocks.php:162
+msgid "Main image"
+msgstr ""
+
+#: inc/blocks.php:163
+msgid "Second (small) image"
+msgstr ""
+
+#: inc/blocks.php:164
+msgid "Badge number (e.g. {years}+)"
+msgstr ""
+
+#: inc/blocks.php:165
+msgid "Badge label"
+msgstr ""
+
+#: inc/blocks.php:166
+msgid "Image on the right"
+msgstr ""
+
+#: inc/blocks.php:173
+msgid "Feature cards"
+msgstr ""
+
+#: inc/blocks.php:180
+msgid "Columns"
+msgstr ""
+
+#: inc/blocks.php:186
+msgid "Card style"
+msgstr ""
+
+#: inc/blocks.php:187
+#: inc/blocks.php:192
+msgid "Cards"
+msgstr ""
+
+#: inc/blocks.php:187
+msgid "Glass (use on dark background)"
+msgstr ""
+
+#: inc/blocks.php:187
+msgid "Minimal"
+msgstr ""
+
+#: inc/blocks.php:195
+#: inc/blocks.php:215
+msgid "Title"
+msgstr ""
+
+#: inc/blocks.php:197
+msgid "Link (optional)"
+msgstr ""
+
+#: inc/blocks.php:205
+msgid "Steps / process"
+msgstr ""
+
+#: inc/blocks.php:212
+msgid "Steps"
+msgstr ""
+
+#: inc/blocks.php:224
+#: inc/post-types.php:60
+msgid "Testimonials"
+msgstr ""
+
+#: inc/blocks.php:229
+msgid "Number to show (0 = all)"
+msgstr ""
+
+#: inc/blocks.php:230
+msgid "Show Google rating badge"
+msgstr ""
+
+#: inc/blocks.php:231
+msgid "Badge text (supports {rating}, {reviews})"
+msgstr ""
+
+#: inc/blocks.php:232
+msgid "Badge link label"
+msgstr ""
+
+#: inc/blocks.php:238
+msgid "Faculty / team"
+msgstr ""
+
+#: inc/blocks.php:240
+msgid "Number (0 = all)"
+msgstr ""
+
+#: inc/blocks.php:243
+msgid "FAQs (with FAQ schema)"
+msgstr ""
+
+#: inc/blocks.php:248
+#: inc/post-types.php:101
+msgid "FAQ group"
+msgstr ""
+
+#: inc/blocks.php:249
+msgid "Max questions (0 = all)"
+msgstr ""
+
+#: inc/blocks.php:252
+msgid "Layout"
+msgstr ""
+
+#: inc/blocks.php:253
+msgid "Heading left, questions right"
+msgstr ""
+
+#: inc/blocks.php:253
+msgid "Stacked"
+msgstr ""
+
+#: inc/blocks.php:262
+msgid "Call to action band"
+msgstr ""
+
+#: inc/blocks.php:272
+msgid "3D orb decoration"
+msgstr ""
+
+#: inc/blocks.php:277
+msgid "Enquiry form"
+msgstr ""
+
+#: inc/blocks.php:282
+msgid "Form card title"
+msgstr ""
+
+#: inc/blocks.php:283
+msgid "Submit button label"
+msgstr ""
+
+#: inc/blocks.php:284
+msgid "Success message"
+msgstr ""
+
+#: inc/blocks.php:285
+msgid "Consent note under the button"
+msgstr ""
+
+#: inc/blocks.php:286
+msgid "Left column tick points (one per line)"
+msgstr ""
+
+#: inc/blocks.php:287
+msgid "Show phone / WhatsApp / address beside the form"
+msgstr ""
+
+#: inc/blocks.php:293
+msgid "Contact cards + map"
+msgstr ""
+
+#: inc/blocks.php:298
+msgid "Card title: phone"
+msgstr ""
+
+#: inc/blocks.php:299
+msgid "Card title: email"
+msgstr ""
+
+#: inc/blocks.php:300
+msgid "Card title: address"
+msgstr ""
+
+#: inc/blocks.php:301
+msgid "Card title: hours"
+msgstr ""
+
+#: inc/blocks.php:302
+msgid "Directions link label"
+msgstr ""
+
+#: inc/blocks.php:303
+msgid "Show Google map"
+msgstr ""
+
+#: inc/blocks.php:309
+msgid "Latest blog posts"
+msgstr ""
+
+#: inc/blocks.php:314
+msgid "Number of posts"
+msgstr ""
+
+#: inc/blocks.php:315
+msgid "Category"
+msgstr ""
+
+#: inc/blocks.php:322
+msgid "Quick facts (AI & search friendly)"
+msgstr ""
+
+#: inc/blocks.php:324
+msgid "A clear fact sheet that search engines and AI assistants can quote."
+msgstr ""
+
+#: inc/blocks.php:328
+msgid "Include business facts from the Customizer"
+msgstr ""
+
+#: inc/blocks.php:331
+msgid "Extra facts"
+msgstr ""
+
+#: inc/blocks.php:334
+msgid "Value"
+msgstr ""
+
+#: inc/blocks.php:342
+msgid "Photo gallery"
+msgstr ""
+
+#: inc/blocks.php:349
+msgid "Photos"
+msgstr ""
+
+#: inc/blocks.php:351
+msgid "Image"
+msgstr ""
+
+#: inc/blocks.php:352
+msgid "Caption"
+msgstr ""
+
+#: inc/blocks.php:355
+msgid "Message when no photos are added (visible to editors only)"
+msgstr ""
+
+#: inc/blocks.php:361
+msgid "Text section with heading"
+msgstr ""
+
+#: inc/blocks.php:458
+msgid "Jollity sections"
+msgstr ""
+
+#: inc/blocks.php:483
+msgid "— All / none —"
+msgstr ""
+
+#: inc/blocks.php:506
+msgid "Content"
+msgstr ""
+
+#: inc/blocks.php:507
+msgid "Add item"
+msgstr ""
+
+#: inc/blocks.php:508
+#: inc/meta-boxes.php:210
+msgid "Remove"
+msgstr ""
+
+#: inc/blocks.php:509
+msgid "Move up"
+msgstr ""
+
+#: inc/blocks.php:510
+msgid "Move down"
+msgstr ""
+
+#: inc/blocks.php:511
+msgid "Item"
+msgstr ""
+
+#: inc/blocks.php:512
+#: inc/meta-boxes.php:209
+msgid "Choose image"
+msgstr ""
+
+#: inc/blocks.php:513
+msgid "Replace image"
+msgstr ""
+
+#: inc/customizer.php:16
+msgid "Business details"
+msgstr ""
+
+#: inc/customizer.php:18
+msgid "Business name"
+msgstr ""
+
+#: inc/customizer.php:18
+msgid "Used in schema, footer and llms.txt. Defaults to the Site Title."
+msgstr ""
+
+#: inc/customizer.php:19
+msgid "Alternate name / abbreviation"
+msgstr ""
+
+#: inc/customizer.php:20
+msgid "Short business description (1–2 sentences)"
+msgstr ""
+
+#: inc/customizer.php:20
+msgid "Shown in the footer and used as the organisation description for Google and AI search engines."
+msgstr ""
+
+#: inc/customizer.php:21
+msgid "Affiliation / accreditation line"
+msgstr ""
+
+#: inc/customizer.php:21
+msgid "e.g. Authorised Training Centre of C-DAC (GIST PACE)."
+msgstr ""
+
+#: inc/customizer.php:22
+msgid "Affiliation website URL"
+msgstr ""
+
+#: inc/customizer.php:23
+msgid "Year founded"
+msgstr ""
+
+#: inc/customizer.php:23
+msgid "Use {years} in any text to show the years of experience automatically."
+msgstr ""
+
+#: inc/customizer.php:24
+msgid "Founder / director name"
+msgstr ""
+
+#: inc/customizer.php:25
+msgid "Subjects taught (one per line)"
+msgstr ""
+
+#: inc/customizer.php:25
+msgid "Feeds the schema \"knowsAbout\" property."
+msgstr ""
+
+#: inc/customizer.php:29
+msgid "Contact, location & hours"
+msgstr ""
+
+#: inc/customizer.php:31
+msgid "Primary phone"
+msgstr ""
+
+#: inc/customizer.php:32
+msgid "Secondary phone"
+msgstr ""
+
+#: inc/customizer.php:33
+msgid "WhatsApp number (with country code)"
+msgstr ""
+
+#: inc/customizer.php:34
+msgid "Email (also receives enquiries)"
+msgstr ""
+
+#: inc/customizer.php:35
+msgid "Street address"
+msgstr ""
+
+#: inc/customizer.php:36
+msgid "City / town"
+msgstr ""
+
+#: inc/customizer.php:37
+msgid "District"
+msgstr ""
+
+#: inc/customizer.php:38
+msgid "State"
+msgstr ""
+
+#: inc/customizer.php:39
+msgid "State ISO code (e.g. IN-GJ)"
+msgstr ""
+
+#: inc/customizer.php:40
+msgid "PIN code"
+msgstr ""
+
+#: inc/customizer.php:41
+msgid "Country code (e.g. IN)"
+msgstr ""
+
+#: inc/customizer.php:42
+msgid "Latitude"
+msgstr ""
+
+#: inc/customizer.php:43
+msgid "Longitude"
+msgstr ""
+
+#: inc/customizer.php:44
+msgid "Areas served (one per line)"
+msgstr ""
+
+#: inc/customizer.php:44
+msgid "Nearby towns and villages your students come from. Used for local SEO."
+msgstr ""
+
+#: inc/customizer.php:45
+msgid "Opening hours (machine format)"
+msgstr ""
+
+#: inc/customizer.php:45
+msgid "One rule per line, e.g. \"Mo-Sa 09:00-21:00\". Days: Mo Tu We Th Fr Sa Su."
+msgstr ""
+
+#: inc/customizer.php:46
+msgid "Opening hours (display text)"
+msgstr ""
+
+#: inc/customizer.php:47
+msgid "Google Maps embed URL"
+msgstr ""
+
+#: inc/customizer.php:47
+msgid "From Google Maps → Share → Embed a map: paste only the src URL."
+msgstr ""
+
+#: inc/customizer.php:48
+msgid "Google Business Profile URL"
+msgstr ""
+
+#: inc/customizer.php:49
+msgid "\"Write a review\" URL"
+msgstr ""
+
+#: inc/customizer.php:53
+msgid "Ratings & trust"
+msgstr ""
+
+#: inc/customizer.php:55
+msgid "Google rating (e.g. 4.8)"
+msgstr ""
+
+#: inc/customizer.php:55
+msgid "Use {rating} in any text."
+msgstr ""
+
+#: inc/customizer.php:56
+msgid "Google review count"
+msgstr ""
+
+#: inc/customizer.php:56
+msgid "Use {reviews} in any text."
+msgstr ""
+
+#: inc/customizer.php:57
+msgid "Add aggregateRating to organisation schema"
+msgstr ""
+
+#: inc/customizer.php:57
+msgid "Google does not show star snippets for reviews a business publishes about itself; leave off unless you know you need it."
+msgstr ""
+
+#: inc/customizer.php:61
+msgid "Social profiles"
+msgstr ""
+
+#: inc/customizer.php:68
+msgid "X / Twitter handle (e.g. @jollityedu)"
+msgstr ""
+
+#: inc/customizer.php:72
+msgid "Header"
+msgstr ""
+
+#: inc/customizer.php:74
+msgid "Show top bar"
+msgstr ""
+
+#: inc/customizer.php:75
+msgid "Top bar announcement"
+msgstr ""
+
+#: inc/customizer.php:75
+msgid "e.g. New batches starting this month. Supports {tokens}."
+msgstr ""
+
+#: inc/customizer.php:76
+msgid "Announcement link"
+msgstr ""
+
+#: inc/customizer.php:77
+msgid "Header button label"
+msgstr ""
+
+#: inc/customizer.php:78
+msgid "Header button link"
+msgstr ""
+
+#: inc/customizer.php:79
+msgid "Sticky header"
+msgstr ""
+
+#: inc/customizer.php:80
+msgid "Show search button"
+msgstr ""
+
+#: inc/customizer.php:84
+msgid "Footer"
+msgstr ""
+
+#: inc/customizer.php:86
+msgid "Footer logo (light version)"
+msgstr ""
+
+#: inc/customizer.php:87
+msgid "Footer about text"
+msgstr ""
+
+#: inc/customizer.php:87
+msgid "Leave empty to use the short business description."
+msgstr ""
+
+#: inc/customizer.php:88
+msgid "Contact column title"
+msgstr ""
+
+#: inc/customizer.php:89
+msgid "Footer call-to-action title"
+msgstr ""
+
+#: inc/customizer.php:90
+msgid "Footer call-to-action text"
+msgstr ""
+
+#: inc/customizer.php:91
+msgid "Footer call-to-action button label"
+msgstr ""
+
+#: inc/customizer.php:92
+msgid "Footer call-to-action button link"
+msgstr ""
+
+#: inc/customizer.php:93
+msgid "Copyright text"
+msgstr ""
+
+#: inc/customizer.php:93
+msgid "Supports {year} and {site}."
+msgstr ""
+
+#: inc/customizer.php:97
+msgid "Quick contact buttons"
+msgstr ""
+
+#: inc/customizer.php:99
+msgid "Floating WhatsApp button"
+msgstr ""
+
+#: inc/customizer.php:100
+msgid "WhatsApp pre-filled message"
+msgstr ""
+
+#: inc/customizer.php:101
+msgid "Sticky mobile action bar (Call / WhatsApp / Enquire)"
+msgstr ""
+
+#: inc/customizer.php:102
+msgid "Label: Call"
+msgstr ""
+
+#: inc/customizer.php:103
+msgid "Label: WhatsApp"
+msgstr ""
+
+#: inc/customizer.php:104
+msgid "Label: Enquire"
+msgstr ""
+
+#: inc/customizer.php:105
+msgid "Enquire button link"
+msgstr ""
+
+#: inc/customizer.php:109
+msgid "Course pages"
+msgstr ""
+
+#: inc/customizer.php:111
+msgid "Courses listing page URL (for breadcrumbs)"
+msgstr ""
+
+#: inc/customizer.php:112
+msgid "Sidebar enquiry card title"
+msgstr ""
+
+#: inc/customizer.php:113
+msgid "Sidebar enquiry card text"
+msgstr ""
+
+#: inc/customizer.php:114
+msgid "Sidebar button label"
+msgstr ""
+
+#: inc/customizer.php:115
+msgid "Syllabus heading"
+msgstr ""
+
+#: inc/customizer.php:116
+msgid "Highlights heading"
+msgstr ""
+
+#: inc/customizer.php:117
+msgid "Career options heading"
+msgstr ""
+
+#: inc/customizer.php:118
+msgid "Course FAQ heading"
+msgstr ""
+
+#: inc/customizer.php:119
+msgid "Related courses heading"
+msgstr ""
+
+#: inc/customizer.php:120
+msgid "Course card link label"
+msgstr ""
+
+#: inc/customizer.php:124
+msgid "SEO, social sharing & AI search"
+msgstr ""
+
+#: inc/customizer.php:126
+msgid "Enable built-in SEO (meta, Open Graph, schema)"
+msgstr ""
+
+#: inc/customizer.php:126
+msgid "Automatically switched off when Yoast, Rank Math, AIOSEO or SEOPress is active (schema for courses & FAQs stays on)."
+msgstr ""
+
+#: inc/customizer.php:127
+msgid "Title separator"
+msgstr ""
+
+#: inc/customizer.php:128
+msgid "Home page SEO title"
+msgstr ""
+
+#: inc/customizer.php:129
+msgid "Home page meta description"
+msgstr ""
+
+#: inc/customizer.php:130
+msgid "Default social sharing image (1200×630)"
+msgstr ""
+
+#: inc/customizer.php:131
+msgid "Google Search Console verification code"
+msgstr ""
+
+#: inc/customizer.php:132
+msgid "Bing Webmaster verification code"
+msgstr ""
+
+#: inc/customizer.php:133
+msgid "Publish /llms.txt for AI assistants"
+msgstr ""
+
+#: inc/customizer.php:134
+msgid "llms.txt summary paragraph"
+msgstr ""
+
+#: inc/customizer.php:138
+msgid "Colours & 3D"
+msgstr ""
+
+#: inc/customizer.php:140
+msgid "Primary colour"
+msgstr ""
+
+#: inc/customizer.php:141
+msgid "Accent colour"
+msgstr ""
+
+#: inc/customizer.php:142
+msgid "Highlight colour (buttons)"
+msgstr ""
+
+#: inc/customizer.php:143
+msgid "Deep background colour"
+msgstr ""
+
+#: inc/customizer.php:144
+msgid "Enable three.js 3D scenes"
+msgstr ""
+
+#: inc/customizer.php:144
+msgid "Scenes pause off-screen and respect \"reduce motion\" settings."
+msgstr ""
+
+#: inc/customizer.php:160
+msgid "Jollity Theme Options"
+msgstr ""
+
+#: inc/demo-import.php:523
+msgid "Jollity Setup"
+msgstr ""
+
+#: inc/demo-import.php:537
+msgid "Jollity Education — setup"
+msgstr ""
+
+#. translators: 1 pages 2 courses 3 faqs
+#: inc/demo-import.php:542
+#, php-format
+msgid "Done: %1$d pages, %2$d courses and %3$d FAQs are ready. Visit the site or edit any page."
+msgstr ""
+
+#: inc/demo-import.php:546
+msgid "Import the starter content: pages built from editable section blocks, 16 courses with syllabus and FAQs, testimonials, blog articles, menus, logo and business details. Everything is saved in WordPress so you can edit or delete it from the admin — nothing is hard-coded in the theme."
+msgstr ""
+
+#: inc/demo-import.php:548
+msgid "Last import:"
+msgstr ""
+
+#: inc/demo-import.php:552
+msgid "Overwrite items that already exist (your edits to those items will be replaced)"
+msgstr ""
+
+#: inc/demo-import.php:553
+msgid "Import starter content"
+msgstr ""
+
+#: inc/demo-import.php:555
+msgid "Where to edit things"
+msgstr ""
+
+#: inc/demo-import.php:557
+msgid "Business details, contact, hours, colours, header/footer text, SEO defaults: Appearance → Customize → Jollity Theme Options."
+msgstr ""
+
+#: inc/demo-import.php:558
+msgid "Menus: Appearance → Menus."
+msgstr ""
+
+#: inc/demo-import.php:559
+msgid "Page sections: edit any page — every section is a \"Jollity sections\" block with its settings in the right sidebar."
+msgstr ""
+
+#: inc/demo-import.php:560
+msgid "Courses, FAQs, Testimonials, Faculty and Enquiries have their own admin menus."
+msgstr ""
+
+#: inc/demo-import.php:561
+msgid "SEO title, description and social image: \"SEO & social sharing\" box under each page, post and course."
+msgstr ""
+
+#: inc/demo-import.php:577
+msgid "Jollity Education theme is active. Import the starter pages, courses and settings in one click."
+msgstr ""
+
+#: inc/demo-import.php:579
+msgid "Open Jollity Setup"
+msgstr ""
+
+#: inc/forms.php:19
+msgid "Enquiries"
+msgstr ""
+
+#: inc/forms.php:20
+#: inc/forms.php:21
+msgid "Enquiry"
+msgstr ""
+
+#: inc/forms.php:22
+msgid "No enquiries yet."
+msgstr ""
+
+#: inc/forms.php:68
+msgid "Full name"
+msgstr ""
+
+#: inc/forms.php:72
+msgid "Mobile number"
+msgstr ""
+
+#: inc/forms.php:76
+msgid "Email (optional)"
+msgstr ""
+
+#: inc/forms.php:80
+msgid "Interested course"
+msgstr ""
+
+#: inc/forms.php:82
+msgid "Not sure yet — please guide me"
+msgstr ""
+
+#: inc/forms.php:89
+#: inc/forms.php:170
+msgid "Message"
+msgstr ""
+
+#: inc/forms.php:93
+msgid "Send enquiry"
+msgstr ""
+
+#: inc/forms.php:100
+#: inc/forms.php:197
+msgid "Thank you! We will call you shortly."
+msgstr ""
+
+#: inc/forms.php:102
+#: inc/forms.php:150
+msgid "Please enter your name and a valid mobile number."
+msgstr ""
+
+#: inc/forms.php:133
+msgid "Your session expired. Please refresh the page and try again."
+msgstr ""
+
+#: inc/forms.php:157
+msgid "You just sent an enquiry. Please wait a minute before sending another."
+msgstr ""
+
+#: inc/forms.php:166
+#: inc/forms.php:214
+msgid "Name"
+msgstr ""
+
+#: inc/forms.php:167
+#: inc/forms.php:215
+msgid "Mobile"
+msgstr ""
+
+#: inc/forms.php:168
+msgid "Email"
+msgstr ""
+
+#: inc/forms.php:169
+#: inc/forms.php:216
+#: inc/post-types.php:20
+msgid "Course"
+msgstr ""
+
+#: inc/forms.php:171
+msgid "Page"
+msgstr ""
+
+#. translators: 1 name 2 course
+#: inc/forms.php:181
+#, php-format
+msgid "%1$s — %2$s"
+msgstr ""
+
+#. translators: %s name
+#: inc/forms.php:193
+#, php-format
+msgid "New course enquiry from %s"
+msgstr ""
+
+#: inc/forms.php:217
+msgid "Received"
+msgstr ""
+
+#: inc/meta-boxes.php:16
+msgid "— None —"
+msgstr ""
+
+#: inc/meta-boxes.php:35
+msgid "— Default —"
+msgstr ""
+
+#: inc/meta-boxes.php:38
+msgid "Course details"
+msgstr ""
+
+#: inc/meta-boxes.php:42
+#: single-jec_course.php:26
+msgid "Duration"
+msgstr ""
+
+#: inc/meta-boxes.php:42
+msgid "e.g. 3 Months"
+msgstr ""
+
+#: inc/meta-boxes.php:43
+#: single-jec_course.php:27
+msgid "Level"
+msgstr ""
+
+#: inc/meta-boxes.php:43
+msgid "e.g. Beginner, Certificate, Diploma"
+msgstr ""
+
+#: inc/meta-boxes.php:44
+msgid "Mode / batch type"
+msgstr ""
+
+#: inc/meta-boxes.php:44
+msgid "e.g. Classroom + practical lab"
+msgstr ""
+
+#: inc/meta-boxes.php:45
+#: single-jec_course.php:29
+msgid "Batch timings"
+msgstr ""
+
+#: inc/meta-boxes.php:46
+#: single-jec_course.php:30
+msgid "Eligibility"
+msgstr ""
+
+#: inc/meta-boxes.php:47
+msgid "Certificate awarded"
+msgstr ""
+
+#: inc/meta-boxes.php:48
+#: single-jec_course.php:33
+msgid "Course code"
+msgstr ""
+
+#: inc/meta-boxes.php:49
+msgid "Fee (optional, numbers only for schema)"
+msgstr ""
+
+#: inc/meta-boxes.php:50
+msgid "Teaching language(s)"
+msgstr ""
+
+#: inc/meta-boxes.php:50
+msgid "e.g. Gujarati, Hindi, English"
+msgstr ""
+
+#: inc/meta-boxes.php:52
+msgid "e.g. New, Popular, Govt. job ready"
+msgstr ""
+
+#: inc/meta-boxes.php:53
+msgid "Featured course"
+msgstr ""
+
+#: inc/meta-boxes.php:54
+msgid "Syllabus modules (one per line)"
+msgstr ""
+
+#: inc/meta-boxes.php:55
+msgid "Key highlights (one per line)"
+msgstr ""
+
+#: inc/meta-boxes.php:56
+msgid "Career options (one per line)"
+msgstr ""
+
+#: inc/meta-boxes.php:57
+msgid "FAQ group shown on this course"
+msgstr ""
+
+#: inc/meta-boxes.php:61
+msgid "Testimonial details"
+msgstr ""
+
+#: inc/meta-boxes.php:65
+msgid "Course / role"
+msgstr ""
+
+#: inc/meta-boxes.php:66
+msgid "Rating (1–5)"
+msgstr ""
+
+#: inc/meta-boxes.php:67
+msgid "Source label"
+msgstr ""
+
+#: inc/meta-boxes.php:67
+msgid "e.g. Google review"
+msgstr ""
+
+#: inc/meta-boxes.php:68
+msgid "Source link"
+msgstr ""
+
+#: inc/meta-boxes.php:72
+msgid "Faculty details"
+msgstr ""
+
+#: inc/meta-boxes.php:76
+msgid "Designation"
+msgstr ""
+
+#: inc/meta-boxes.php:77
+msgid "Experience"
+msgstr ""
+
+#: inc/meta-boxes.php:78
+msgid "Subjects"
+msgstr ""
+
+#: inc/meta-boxes.php:82
+msgid "SEO & social sharing"
+msgstr ""
+
+#: inc/meta-boxes.php:86
+msgid "SEO title"
+msgstr ""
+
+#: inc/meta-boxes.php:86
+msgid "Ideal: 50–60 characters. Leave empty to use the page title."
+msgstr ""
+
+#: inc/meta-boxes.php:87
+msgid "Meta description"
+msgstr ""
+
+#: inc/meta-boxes.php:87
+msgid "Ideal: 140–160 characters. Leave empty to use the excerpt."
+msgstr ""
+
+#: inc/meta-boxes.php:88
+msgid "Social sharing image"
+msgstr ""
+
+#: inc/meta-boxes.php:88
+msgid "1200×630 px. Falls back to the featured image, then the default image."
+msgstr ""
+
+#: inc/meta-boxes.php:90
+msgid "Page type (schema)"
+msgstr ""
+
+#: inc/meta-boxes.php:94
+msgid "Automatic"
+msgstr ""
+
+#: inc/meta-boxes.php:102
+msgid "Hide the page title banner"
+msgstr ""
+
+#: inc/meta-boxes.php:102
+msgid "Use when the page starts with its own hero block."
+msgstr ""
+
+#: inc/meta-boxes.php:103
+msgid "Hide from search engines (noindex)"
+msgstr ""
+
+#: inc/meta-boxes.php:301
+#: inc/meta-boxes.php:315
+msgid "FAQ group for this category page"
+msgstr ""
+
+#: inc/post-types.php:19
+#: inc/schema.php:490
+#: inc/template-tags.php:48
+msgid "Courses"
+msgstr ""
+
+#: inc/post-types.php:21
+msgid "Add new course"
+msgstr ""
+
+#: inc/post-types.php:22
+msgid "Edit course"
+msgstr ""
+
+#: inc/post-types.php:23
+msgid "All courses"
+msgstr ""
+
+#: inc/post-types.php:25
+msgid "No courses found."
+msgstr ""
+
+#: inc/post-types.php:26
+msgid "Course image"
+msgstr ""
+
+#: inc/post-types.php:27
+msgid "Set course image"
+msgstr ""
+
+#: inc/post-types.php:45
+msgid "Course category"
+msgstr ""
+
+#: inc/post-types.php:46
+msgid "Add new course category"
+msgstr ""
+
+#: inc/post-types.php:61
+msgid "Testimonial"
+msgstr ""
+
+#: inc/post-types.php:62
+msgid "Add new testimonial"
+msgstr ""
+
+#: inc/post-types.php:63
+msgid "Edit testimonial"
+msgstr ""
+
+#: inc/post-types.php:79
+msgid "FAQs"
+msgstr ""
+
+#: inc/post-types.php:80
+msgid "FAQ"
+msgstr ""
+
+#: inc/post-types.php:81
+msgid "Add new question"
+msgstr ""
+
+#: inc/post-types.php:82
+msgid "Edit question"
+msgstr ""
+
+#: inc/post-types.php:83
+msgid "All FAQs"
+msgstr ""
+
+#: inc/post-types.php:100
+msgid "FAQ groups"
+msgstr ""
+
+#: inc/post-types.php:102
+msgid "Add new FAQ group"
+msgstr ""
+
+#: inc/post-types.php:116
+msgid "Faculty"
+msgstr ""
+
+#: inc/post-types.php:117
+msgid "Faculty member"
+msgstr ""
+
+#: inc/post-types.php:118
+msgid "Add faculty member"
+msgstr ""
+
+#: inc/post-types.php:119
+msgid "Edit faculty member"
+msgstr ""
+
+#: inc/post-types.php:141
+msgid "Type the question"
+msgstr ""
+
+#: inc/post-types.php:143
+msgid "Student name"
+msgstr ""
+
+#: inc/post-types.php:145
+msgid "Faculty member name"
+msgstr ""
+
+#: inc/post-types.php:147
+msgid "Course name"
+msgstr ""
+
+#: inc/schema.php:249
+msgid "Computer courses"
+msgstr ""
+
+#. translators: %s query
+#: inc/seo.php:84
+#, php-format
+msgid "Search results for “%s”."
+msgstr ""
+
+#: inc/setup.php:44
+msgid "Primary menu (header)"
+msgstr ""
+
+#: inc/setup.php:45
+msgid "Top bar menu"
+msgstr ""
+
+#: inc/setup.php:46
+msgid "Footer column 1"
+msgstr ""
+
+#: inc/setup.php:47
+msgid "Footer column 2"
+msgstr ""
+
+#: inc/setup.php:48
+msgid "Footer bottom (legal) menu"
+msgstr ""
+
+#: inc/setup.php:72
+msgid "Blog sidebar"
+msgstr ""
+
+#: inc/setup.php:74
+msgid "Shown beside blog posts and archives."
+msgstr ""
+
+#: inc/setup.php:82
+msgid "Course sidebar (below enquiry card)"
+msgstr ""
+
+#: inc/setup.php:84
+msgid "Shown on single course pages."
+msgstr ""
+
+#: inc/setup.php:92
+msgid "Footer extra column"
+msgstr ""
+
+#: inc/setup.php:94
+msgid "Optional widgets shown in the footer after the menus."
+msgstr ""
+
+#: inc/setup.php:118
+msgid "Sending…"
+msgstr ""
+
+#: inc/setup.php:119
+msgid "Something went wrong. Please call us or try again."
+msgstr ""
+
+#: inc/setup.php:120
+msgid "Close"
+msgstr ""
+
+#: inc/template-tags.php:57
+msgid "Home"
+msgstr ""
+
+#. translators: %s search query
+#: inc/template-tags.php:110
+#, php-format
+msgid "Search: %s"
+msgstr ""
+
+#: inc/template-tags.php:116
+#: inc/template-tags.php:157
+msgid "Page not found"
+msgstr ""
+
+#: inc/template-tags.php:129
+msgid "Breadcrumb"
+msgstr ""
+
+#. translators: %s: search query
+#: inc/template-tags.php:154
+#, php-format
+msgid "Results for “%s”"
+msgstr ""
+
+#. translators: %s site name
+#: inc/template-tags.php:239
+#, php-format
+msgid "%s — home"
+msgstr ""
+
+#: inc/template-tags.php:282
+msgid "Google Business Profile"
+msgstr ""
+
+#. translators: %s rating
+#: inc/template-tags.php:305
+#, php-format
+msgid "Rated %s out of 5"
+msgstr ""
+
+#: inc/template-tags.php:342
+msgid "View course"
+msgstr ""
+
+#. translators: %s date
+#: inc/template-tags.php:445
+#, php-format
+msgid "Updated %s"
+msgstr ""
+
+#. translators: %s menu item title
+#: inc/template-tags.php:461
+#, php-format
+msgid "Show submenu for %s"
+msgstr ""
+
+#: search.php:24
+msgid "No results matched your search. Try another word, or call us and we will guide you."
+msgstr ""
+
+#: searchform.php:11
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:13
+msgid "Search courses, topics…"
+msgstr ""
+
+#: single-jec_course.php:28
+msgid "Mode"
+msgstr ""
+
+#: single-jec_course.php:31
+msgid "Certificate"
+msgstr ""
+
+#: single-jec_course.php:32
+msgid "Language"
+msgstr ""
+
+#: single-jec_course.php:50
+msgid "Course highlights"
+msgstr ""
+
+#: single-jec_course.php:61
+msgid "What you will learn"
+msgstr ""
+
+#: single-jec_course.php:72
+msgid "Career options"
+msgstr ""
+
+#: single-jec_course.php:83
+msgid "Frequently asked questions"
+msgstr ""
+
+#: single-jec_course.php:89
+msgid "Course summary and enquiry"
+msgstr ""
+
+#. translators: %s course
+#: single-jec_course.php:104
+#, php-format
+msgid "Hello, I want details about the %s course."
+msgstr ""
+
+#: single-jec_course.php:155
+msgid "Related courses"
+msgstr ""
+
+#: taxonomy-course_category.php:25
+msgid "No courses in this category yet."
+msgstr ""
+
+#. translators: %s category
+#: taxonomy-course_category.php:35
+#, php-format
+msgid "%s — FAQs"
+msgstr ""
