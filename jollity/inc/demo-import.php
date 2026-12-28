@@ -77,15 +77,19 @@ function jec_demo_attachment( $file, $alt ) {
 			'meta_key'    => '_jec_demo_file', // phpcs:ignore
 			'meta_value'  => $file, // phpcs:ignore
 			'numberposts' => 1,
+			'orderby'     => 'ID',
+			'order'       => 'DESC',
 			'fields'      => 'ids',
 		)
 	);
-	if ( $existing ) {
-		return (int) $existing[0];
-	}
 	$path = JEC_DIR . '/assets/img/' . $file;
 	if ( ! file_exists( $path ) ) {
-		return 0;
+		return $existing ? (int) $existing[0] : 0;
+	}
+	// Reuse the earlier import only while the bundled file is unchanged, so a new logo in a theme update is picked up.
+	$hash = md5_file( $path );
+	if ( $existing && get_post_meta( $existing[0], '_jec_demo_hash', true ) === $hash ) {
+		return (int) $existing[0];
 	}
 	require_once ABSPATH . 'wp-admin/includes/image.php';
 	$upload = wp_upload_bits( $file, null, file_get_contents( $path ) ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents
@@ -107,6 +111,7 @@ function jec_demo_attachment( $file, $alt ) {
 	wp_update_attachment_metadata( $id, wp_generate_attachment_metadata( $id, $upload['file'] ) );
 	update_post_meta( $id, '_wp_attachment_image_alt', $alt );
 	update_post_meta( $id, '_jec_demo_file', $file );
+	update_post_meta( $id, '_jec_demo_hash', $hash );
 	return (int) $id;
 }
 
@@ -274,6 +279,17 @@ function jec_demo_resolve_links( $content, $pages, $courses ) {
 }
 
 /**
+ * Whether an image setting is empty or still holds an image from the starter content (never one the owner uploaded).
+ *
+ * @param string $mod Theme mod holding an attachment ID.
+ * @return bool
+ */
+function jec_demo_image_replaceable( $mod ) {
+	$id = (int) get_theme_mod( $mod );
+	return ! $id || ! get_post( $id ) || get_post_meta( $id, '_jec_demo_file', true );
+}
+
+/**
  * Run the import.
  *
  * @param bool $overwrite Overwrite content that already exists.
@@ -294,7 +310,8 @@ function jec_import_demo( $overwrite = false ) {
 	foreach ( $data['options'] as $k => $v ) {
 		update_option( $k, $v );
 	}
-	if ( $icon ) {
+	$old_icon = (int) get_option( 'site_icon' );
+	if ( $icon && ( $overwrite || ! $old_icon || ! get_post( $old_icon ) || get_post_meta( $old_icon, '_jec_demo_file', true ) ) ) {
 		update_option( 'site_icon', $icon );
 	}
 
@@ -304,13 +321,13 @@ function jec_import_demo( $overwrite = false ) {
 			set_theme_mod( 'jec_' . $k, $v );
 		}
 	}
-	if ( $logo ) {
+	if ( $logo && ( $overwrite || jec_demo_image_replaceable( 'custom_logo' ) ) ) {
 		set_theme_mod( 'custom_logo', $logo );
 	}
-	if ( $logo_light && ( $overwrite || ! get_theme_mod( 'jec_footer_logo' ) ) ) {
+	if ( $logo_light && ( $overwrite || jec_demo_image_replaceable( 'jec_footer_logo' ) ) ) {
 		set_theme_mod( 'jec_footer_logo', $logo_light );
 	}
-	if ( $og && ( $overwrite || ! get_theme_mod( 'jec_og_image' ) ) ) {
+	if ( $og && ( $overwrite || jec_demo_image_replaceable( 'jec_og_image' ) ) ) {
 		set_theme_mod( 'jec_og_image', $og );
 	}
 
